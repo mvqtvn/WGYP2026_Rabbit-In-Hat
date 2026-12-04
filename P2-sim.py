@@ -1,3 +1,6 @@
+# Unfortunately this code was fully written by Gemini due to a lack of time =( 
+# Fortunately, this code is NOT a simulation, just a calculation function =)
+
 import numpy as np
 import pandas as pd
 
